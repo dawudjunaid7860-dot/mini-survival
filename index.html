@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Mini Survival</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- Blurred backdrop of the same picture fills landscape side bars -->
+    <div class="backdrop" aria-hidden="true"></div>
+
+    <!-- HOME: Dawud's picture, full-screen, with real buttons over the drawn ones -->
+    <main id="screen-home" class="screen">
+      <div class="stage">
+        <img class="home-img" src="/assets/homepage.jpg" alt="Mini Survival — a kid in a red cap shooting zombies on a bright street" draggable="false" />
+        <button id="btn-play" class="hotspot" style="left:16%; top:63%; width:68%; height:8%;" aria-label="Play"></button>
+        <button id="btn-howto" class="hotspot" style="left:23%; top:76.2%; width:54%; height:6.8%;" aria-label="How to play"></button>
+        <button id="btn-gear" class="hotspot gear" style="left:85%; top:2.2%; width:11%; height:5%;" aria-label="Settings"></button>
+        <a id="btn-assets" class="assets-link" href="/assets.html">🎨 Assets</a>
+      </div>
+    </main>
+
+    <!-- BLANK (Phase 1: no gameplay yet) -->
+    <main id="screen-blank" class="screen hidden">
+      <button id="btn-menu" class="menu-btn">‹ Menu</button>
+    </main>
+
+    <!-- SETTINGS -->
+    <div id="settings-panel" class="overlay hidden" role="dialog" aria-label="Settings">
+      <div class="panel">
+        <h2>⚙️ Settings</h2>
+        <label class="row">
+          <span>🔊 Volume</span>
+          <input id="volume" type="range" min="0" max="100" value="70" />
+          <b id="volume-value">70</b>
+        </label>
+        <label class="row">
+          <span>🔔 Sound</span>
+          <button id="toggle-sound" class="toggle on" type="button">ON</button>
+        </label>
+        <label class="row">
+          <span>🎵 Music</span>
+          <button id="toggle-music" class="toggle on" type="button">ON</button>
+        </label>
+        <button id="btn-test-sound" class="big-btn" type="button">▶ Test sound</button>
+        <button id="btn-close-settings" class="big-btn secondary" type="button">Close</button>
+      </div>
+    </div>
+
+    <!-- HOW TO PLAY -->
+    <div id="howto-panel" class="overlay hidden" role="dialog" aria-label="How to play">
+      <div class="panel">
+        <h2>🎮 How to play</h2>
+        <ul class="howto-list">
+          <li>🌲 <b>Gather</b> wood, stone and metal.</li>
+          <li>🧱 <b>Build</b> your mini base — walls, spike traps and turrets.</li>
+          <li>🔥 A <b>campfire</b> heals you.</li>
+          <li>🧟 <b>Shoot the zombies</b> — don't let them smash your base!</li>
+          <li>🏆 <b>Beat the level</b> — a BOSS waits at the end of EVERY level.</li>
+          <li>👥 <b>Play with a team</b> — revive each other when one goes down.</li>
+        </ul>
+        <button id="btn-close-howto" class="big-btn" type="button">Got it!</button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
