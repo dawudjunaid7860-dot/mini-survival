@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Survival — Asset Showcase</title>
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        background: #141f14;
+        color: #fff;
+        font-family: "Trebuchet MS", system-ui, sans-serif;
+        padding: 16px 14px 40px;
+      }
+      h1 { font-size: 26px; text-align: center; margin: 6px 0 4px; }
+      .sub { text-align: center; color: #bfe3b0; margin-bottom: 8px; font-size: 15px; }
+      .back {
+        display: block; width: max-content; margin: 10px auto 18px;
+        background: #51cf66; color: #fff; font-weight: bold; text-decoration: none;
+        padding: 10px 22px; border-radius: 999px; font-size: 17px;
+      }
+      h2 {
+        font-size: 20px; margin: 26px 0 4px;
+        border-bottom: 3px solid #51cf66; padding-bottom: 4px;
+      }
+      .note { color: #c9d6c9; font-size: 14px; margin: 4px 0 12px; line-height: 1.4; }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 12px;
+      }
+      .card {
+        background: #243024; border: 2px solid #3c5a3c; border-radius: 14px;
+        padding: 10px 8px; text-align: center;
+      }
+      .card img {
+        image-rendering: pixelated;
+        width: 96px; height: 96px; object-fit: contain;
+        background: #2f6b33;
+        background-image:
+          linear-gradient(45deg, #356f38 25%, transparent 25%),
+          linear-gradient(-45deg, #356f38 25%, transparent 25%),
+          linear-gradient(45deg, transparent 75%, #356f38 75%),
+          linear-gradient(-45deg, transparent 75%, #356f38 75%);
+        background-size: 16px 16px; background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+        border-radius: 10px;
+      }
+      .card .name { font-weight: bold; font-size: 15px; margin-top: 6px; }
+      .card .src { font-size: 12px; color: #a9c4a9; margin-top: 2px; line-height: 1.35; }
+      .badge {
+        display: inline-block; background: #ffd43b; color: #5c3d00;
+        font-size: 11px; font-weight: bold; border-radius: 999px;
+        padding: 2px 8px; margin-top: 5px;
+      }
+      .zombie-tint { filter: sepia(1) hue-rotate(62deg) saturate(3.2) brightness(0.95); }
+      footer { text-align: center; color: #8fa88f; font-size: 13px; margin-top: 30px; line-height: 1.5; }
+    </style>
+  </head>
+  <body>
+    <h1>🎨 Mini Survival — Asset Showcase</h1>
+    <p class="sub">These are the best free top-down sprites I found. Look at them and tell me which ones you like!</p>
+    <a class="back" href="/">‹ Back to homepage</a>
+
+    <h2>🧍 Player — the kid with the gun</h2>
+    <p class="note">Kenney Top-down Shooter (CC0). The survivor is the closest free player — blue shirt, dark hair, gun in hand. The picture's kid has a <b>red cap</b>, which this sprite does not have — if you want the exact red-cap look, I will draw a custom player sprite in Phase 2.</p>
+    <div class="grid">
+      <div class="card"><img src="/assets/kenney/top-down-shooter/characters/survivor1_gun.png" alt="Survivor with gun" /><div class="name">Player — with gun</div><div class="src">survivor1_gun.png</div><span class="badge">⭐ RECOMMENDED</span></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/characters/survivor1_stand.png" alt="Survivor standing" /><div class="name">Player — standing</div><div class="src">survivor1_stand.png</div></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/characters/survivor1_machine.png" alt="Survivor with machine gun" /><div class="name">Player — machine gun</div><div class="src">survivor1_machine.png</div></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/characters/survivor1_reload.png" alt="Survivor reloading" /><div class="name">Player — reloading</div><div class="src">survivor1_reload.png</div></div>
+    </div>
+
+    <h2>🧟 Zombies</h2>
+    <p class="note">Kenney Top-down Shooter (CC0). The real zombie is green with an orange shirt. The other people below are shown with a green tint — in the game they would be coloured green too, so each one becomes a different zombie type (different shirts, like the picture's red, purple and blue zombies).</p>
+    <div class="grid">
+      <div class="card"><img src="/assets/kenney/top-down-shooter/characters/zoimbie1_stand.png" alt="Zombie standing" /><div class="name">Zombie — standing</div><div class="src">zoimbie1_stand.png</div><span class="badge">⭐ RECOMMENDED</span></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/characters/zoimbie1_gun.png" alt="Zombie with gun" /><div class="name">Zombie — with gun</div><div class="src">zoimbie1_gun.png</div></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/characters/zoimbie1_machine.png" alt="Zombie with machine gun" /><div class="name">Zombie — machine gun</div><div class="src">zoimbie1_machine.png</div></div>
+      <div class="card"><img class="zombie-tint" src="/assets/kenney/top-down-shooter/characters/hitman1_stand.png" alt="Hitman tinted green" /><div class="name">Zombie type — Hitman</div><div class="src">hitman1_stand.png + green tint</div></div>
+      <div class="card"><img class="zombie-tint" src="/assets/kenney/top-down-shooter/characters/soldier1_stand.png" alt="Soldier tinted green" /><div class="name">Zombie type — Soldier</div><div class="src">soldier1_stand.png + green tint</div></div>
+      <div class="card"><img class="zombie-tint" src="/assets/kenney/top-down-shooter/characters/womanGreen_stand.png" alt="Woman tinted green" /><div class="name">Zombie type — Woman</div><div class="src">womanGreen_stand.png + green tint</div></div>
+      <div class="card"><img class="zombie-tint" src="/assets/kenney/top-down-shooter/characters/manBlue_stand.png" alt="Man in blue tinted green" /><div class="name">Zombie type — Blue shirt</div><div class="src">manBlue_stand.png + green tint</div></div>
+      <div class="card"><img class="zombie-tint" src="/assets/kenney/top-down-shooter/characters/manBrown_stand.png" alt="Man in brown tinted green" /><div class="name">Zombie type — Brown shirt</div><div class="src">manBrown_stand.png + green tint</div></div>
+      <div class="card"><img class="zombie-tint" src="/assets/kenney/top-down-shooter/characters/manOld_stand.png" alt="Old man tinted green" /><div class="name">Zombie type — Old man</div><div class="src">manOld_stand.png + green tint</div></div>
+    </div>
+
+    <h2>🔫 Weapons</h2>
+    <p class="note">Kenney Top-down Shooter (CC0) — pistol, machine gun and silenced gun.</p>
+    <div class="grid">
+      <div class="card"><img src="/assets/kenney/top-down-shooter/weapons/weapon_gun.png" alt="Pistol" /><div class="name">Pistol</div><div class="src">weapon_gun.png</div><span class="badge">⭐ RECOMMENDED</span></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/weapons/weapon_machine.png" alt="Machine gun" /><div class="name">Machine gun</div><div class="src">weapon_machine.png</div></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/weapons/weapon_silencer.png" alt="Silenced gun" /><div class="name">Silenced gun</div><div class="src">weapon_silencer.png</div></div>
+    </div>
+
+    <h2>🌱 Ground tiles</h2>
+    <p class="note">Kenney Top-down Shooter (CC0) — grass, dirt, stone, bright grass and water. Plus two ground tiles from Kenney Tower Defense Top-Down (CC0).</p>
+    <div class="grid">
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_01.png" alt="Grass" /><div class="name">Grass</div><div class="src">tile_01.png</div><span class="badge">⭐ RECOMMENDED</span></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_05.png" alt="Dirt" /><div class="name">Dirt</div><div class="src">tile_05.png</div></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_09.png" alt="Stone" /><div class="name">Stone</div><div class="src">tile_09.png</div></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_17.png" alt="Bright grass" /><div class="name">Bright grass</div><div class="src">tile_17.png</div></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_19.png" alt="Water" /><div class="name">Water</div><div class="src">tile_19.png</div></div>
+      <div class="card"><img src="/assets/kenney/tower-defense-top-down/towerDefense_tile151.png" alt="Tower defense green ground" /><div class="name">TD green ground</div><div class="src">towerDefense_tile151.png</div></div>
+      <div class="card"><img src="/assets/kenney/tower-defense-top-down/towerDefense_tile152.png" alt="Tower defense brown ground" /><div class="name">TD brown ground</div><div class="src">towerDefense_tile152.png</div></div>
+    </div>
+
+    <h2>🧱 Walls (for your base)</h2>
+    <p class="note">Kenney Top-down Shooter (CC0) — orange and brown wall pieces. The pack has a full set of wall corners and joins.</p>
+    <div class="grid">
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_136.png" alt="Orange wall" /><div class="name">Wall — orange</div><div class="src">tile_136.png</div><span class="badge">⭐ RECOMMENDED</span></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_137.png" alt="Brown wall" /><div class="name">Wall — brown</div><div class="src">tile_137.png</div></div>
+    </div>
+
+    <h2>🌳 Trees &amp; bushes</h2>
+    <p class="note">Kenney Top-down Shooter (CC0).</p>
+    <div class="grid">
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_182.png" alt="Big green tree" /><div class="name">Big green tree</div><div class="src">tile_182.png</div><span class="badge">⭐ RECOMMENDED</span></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_183.png" alt="Round green tree" /><div class="name">Round green tree</div><div class="src">tile_183.png</div></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_184.png" alt="Big orange tree" /><div class="name">Big orange tree</div><div class="src">tile_184.png</div></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_185.png" alt="Small orange tree" /><div class="name">Small orange tree</div><div class="src">tile_185.png</div></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_208.png" alt="Green bush" /><div class="name">Green bush</div><div class="src">tile_208.png</div></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_210.png" alt="Orange bush" /><div class="name">Orange bush</div><div class="src">tile_210.png</div></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_234.png" alt="Small green bush" /><div class="name">Small green bush</div><div class="src">tile_234.png</div></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_235.png" alt="Small orange bush" /><div class="name">Small orange bush</div><div class="src">tile_235.png</div></div>
+    </div>
+
+    <h2>📦 Crates &amp; barrels</h2>
+    <p class="note">Kenney Top-down Shooter (CC0) — wooden crates and barrel tops (barrels seen from above are round).</p>
+    <div class="grid">
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_156.png" alt="Wooden crate" /><div class="name">Wooden crate</div><div class="src">tile_156.png</div><span class="badge">⭐ RECOMMENDED</span></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_157.png" alt="Small wooden crate" /><div class="name">Small crate</div><div class="src">tile_157.png</div></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_316.png" alt="Orange barrel" /><div class="name">Barrel — orange</div><div class="src">tile_316.png</div></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_317.png" alt="Grey barrel" /><div class="name">Barrel — grey</div><div class="src">tile_317.png</div></div>
+    </div>
+
+    <h2>🪨 Rocks</h2>
+    <p class="note">Kenney Top-down Shooter (CC0).</p>
+    <div class="grid">
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_236.png" alt="Green rock" /><div class="name">Rock — green</div><div class="src">tile_236.png</div></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_237.png" alt="Orange rock" /><div class="name">Rock — orange</div><div class="src">tile_237.png</div></div>
+      <div class="card"><img src="/assets/kenney/top-down-shooter/tiles/tile_238.png" alt="Blue rock" /><div class="name">Rock — blue</div><div class="src">tile_238.png</div></div>
+    </div>
+
+    <h2>🗼 Turrets (shoot zombies for you)</h2>
+    <p class="note">Kenney Tower Defense Top-Down (CC0) — turret bases and guns. The green and red ones are the finished turrets; the grey ones are bases to build on.</p>
+    <div class="grid">
+      <div class="card"><img src="/assets/kenney/tower-defense-top-down/towerDefense_tile249.png" alt="Green turret" /><div class="name">Turret — green</div><div class="src">towerDefense_tile249.png</div><span class="badge">⭐ RECOMMENDED</span></div>
+      <div class="card"><img src="/assets/kenney/tower-defense-top-down/towerDefense_tile250.png" alt="Red double turret" /><div class="name">Turret — red double</div><div class="src">towerDefense_tile250.png</div></div>
+      <div class="card"><img src="/assets/kenney/tower-defense-top-down/towerDefense_tile192.png" alt="Turret base" /><div class="name">Turret base</div><div class="src">towerDefense_tile192.png</div></div>
+      <div class="card"><img src="/assets/kenney/tower-defense-top-down/towerDefense_tile193.png" alt="Rocket base" /><div class="name">Rocket base</div><div class="src">towerDefense_tile193.png</div></div>
+      <div class="card"><img src="/assets/kenney/tower-defense-top-down/towerDefense_tile194.png" alt="Double rocket launcher" /><div class="name">Double rockets</div><div class="src">towerDefense_tile194.png</div></div>
+      <div class="card"><img src="/assets/kenney/tower-defense-top-down/towerDefense_tile195.png" alt="Single rocket launcher" /><div class="name">Single rocket</div><div class="src">towerDefense_tile195.png</div></div>
+      <div class="card"><img src="/assets/kenney/tower-defense-top-down/towerDefense_tile203.png" alt="Turret base 2" /><div class="name">Turret base 2</div><div class="src">towerDefense_tile203.png</div></div>
+      <div class="card"><img src="/assets/kenney/tower-defense-top-down/towerDefense_tile226.png" alt="Turret base 3" /><div class="name">Turret base 3</div><div class="src">towerDefense_tile226.png</div></div>
+      <div class="card"><img src="/assets/kenney/tower-defense-top-down/towerDefense_tile227.png" alt="Turret base 4" /><div class="name">Turret base 4</div><div class="src">towerDefense_tile227.png</div></div>
+      <div class="card"><img src="/assets/kenney/tower-defense-top-down/towerDefense_tile245.png" alt="Small green turret" /><div class="name">Small turret</div><div class="src">towerDefense_tile245.png</div></div>
+    </div>
+
+    <h2>✏️ Designed for Mini Survival</h2>
+    <p class="note">No free pack had these two, so they were designed for this game (Dawud said designing them is OK when no free asset fits).</p>
+    <div class="grid">
+      <div class="card"><img src="/assets/custom/spike-trap.png" alt="Spike trap" /><div class="name">Spike trap</div><div class="src">custom / spike-trap.png</div><span class="badge">⭐ RECOMMENDED</span></div>
+      <div class="card"><img src="/assets/custom/campfire.png" alt="Campfire" /><div class="name">Campfire (heals you)</div><div class="src">custom / campfire.png</div><span class="badge">⭐ RECOMMENDED</span></div>
+    </div>
+
+    <footer>
+      Sources &amp; licences<br />
+      • Kenney Top-down Shooter — kenney.nl/assets/top-down-shooter — CC0 (public domain)<br />
+      • Kenney Tower Defense Top-Down — kenney.nl/assets/tower-defense-top-down — CC0 (public domain)<br />
+      • Spike trap &amp; campfire — designed for Mini Survival<br />
+      • Homepage picture — Dawud's own reference art
+    </footer>
+  </body>
+</html>
