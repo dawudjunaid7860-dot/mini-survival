@@ -10,13 +10,25 @@ html, body {
 
 .hidden { display: none !important; }
 
-/* Blurred copy of the picture behind everything (fills landscape side bars) */
+/* Blurred copy of the picture behind everything (fills landscape side bars).
+   Two layers crossfade in sync with the homepage pictures. */
 .backdrop {
   position: fixed;
   inset: 0;
-  background: url("/assets/homepage.jpg") center / cover no-repeat;
-  filter: blur(18px) brightness(0.55) saturate(1.2);
   z-index: 0;
+  overflow: hidden;
+}
+.backdrop-layer {
+  position: absolute;
+  inset: 0;
+  background: center / cover no-repeat;
+  filter: blur(18px) brightness(0.55) saturate(1.2);
+  opacity: 0;
+  transition: opacity 1.5s ease;
+}
+#backdrop-a {
+  background-image: url("/assets/homepage-campsite.jpg");
+  opacity: 1;
 }
 
 .screen {
@@ -44,9 +56,20 @@ html, body {
   object-fit: cover;
 }
 
-/* Real buttons sit invisibly on top of the drawn ones */
+/* Two stacked homepage layers crossfade every 15s (GTA loading screen style) */
+.fade-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  opacity: 0;
+  transition: opacity 1.5s ease;
+}
+#home-img-a { opacity: 1; }
+
+/* Real buttons sit invisibly on top of the drawn ones (above the fading layers) */
 .hotspot {
   position: absolute;
+  z-index: 2;
   background: transparent;
   border: none;
   cursor: pointer;
@@ -58,6 +81,7 @@ html, body {
 
 .assets-link {
   position: absolute;
+  z-index: 2;
   left: 50%;
   bottom: 1.2%;
   transform: translateX(-50%);

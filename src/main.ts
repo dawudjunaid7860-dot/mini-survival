@@ -145,9 +145,75 @@ document.addEventListener('keydown', (e) => {
 
 renderSettings()
 
+// --- Rotating homepage (GTA loading screen style) -------------------------
+// Three pictures, one every 15 seconds, fading into the next. Order:
+// campsite (forest) -> school -> street -> repeat. The timer is one global
+// wall-clock timer started at page load, so it keeps running while Settings
+// or HOW TO PLAY is open and while the blank screen is showing — coming
+// back to the homepage never restarts the clock or jumps back to picture 1.
+const HOMEPAGES = [
+  '/assets/homepage-campsite.jpg',
+  '/assets/homepage-school.jpg',
+  '/assets/homepage.jpg',
+]
+const ROTATE_MS = 15000
+const ROTATION_START = Date.now()
+
+// Preload all three pictures at startup so a swap never shows a blank frame
+for (const url of HOMEPAGES) {
+  const img = new Image()
+  img.src = url
+}
+
+function homepageIndex(now: number = Date.now()): number {
+  return Math.floor((now - ROTATION_START) / ROTATE_MS) % HOMEPAGES.length
+}
+
+// Two stacked layers crossfade: the incoming layer fades in over the old one.
+class Crossfader {
+  private front = 0
+  constructor(
+    private readonly layers: HTMLElement[],
+    private readonly apply: (el: HTMLElement, url: string) => void,
+  ) {}
+
+  show(url: string): void {
+    const back = this.layers[1 - this.front]
+    this.apply(back, url)
+    back.style.opacity = '1'
+    this.layers[this.front].style.opacity = '0'
+    this.front = 1 - this.front
+  }
+}
+
+const stageFader = new Crossfader(
+  [$('home-img-a'), $('home-img-b')],
+  (el, url) => {
+    ;(el as HTMLImageElement).src = url
+  },
+)
+const backdropFader = new Crossfader(
+  [$('backdrop-a'), $('backdrop-b')],
+  (el, url) => {
+    el.style.backgroundImage = `url("${url}")`
+  },
+)
+
+let displayedHomepage = 0
+function syncHomepage(): void {
+  const idx = homepageIndex()
+  if (idx === displayedHomepage) return
+  displayedHomepage = idx
+  stageFader.show(HOMEPAGES[idx])
+  backdropFader.show(HOMEPAGES[idx])
+}
+window.setInterval(syncHomepage, 250)
+
 // Probe hook (for testing only — lets a probe read the current screen/settings)
 ;(window as unknown as { __ms: unknown }).__ms = {
   screen: () => currentScreen,
   settings: () => ({ ...settings }),
   testSound: () => playTestSound(),
+  homepage: () => displayedHomepage,
+  homepageIndex: () => homepageIndex(),
 }
