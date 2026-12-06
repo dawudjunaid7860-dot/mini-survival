@@ -4,16 +4,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
     <title>Mini Survival</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🧟%3C/text%3E%3C/svg%3E" />
     <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
-    <!-- Blurred backdrop of the same picture fills landscape side bars -->
-    <div class="backdrop" aria-hidden="true"></div>
+    <!-- Blurred backdrop fills landscape side bars; two layers crossfade with the homepage -->
+    <div class="backdrop" aria-hidden="true">
+      <div class="backdrop-layer" id="backdrop-a"></div>
+      <div class="backdrop-layer" id="backdrop-b"></div>
+    </div>
 
-    <!-- HOME: Dawud's picture, full-screen, with real buttons over the drawn ones -->
+    <!-- HOME: Dawud's pictures, full-screen, rotating every 15s with a fade (GTA loading screen style) -->
     <main id="screen-home" class="screen">
       <div class="stage">
-        <img class="home-img" src="/assets/homepage.jpg" alt="Mini Survival — a kid in a red cap shooting zombies on a bright street" draggable="false" />
+        <img class="home-img fade-layer" id="home-img-a" src="/assets/homepage-campsite.jpg" alt="Mini Survival — a kid in a red cap shooting zombies at a forest campsite" draggable="false" />
+        <img class="home-img fade-layer" id="home-img-b" src="/assets/homepage-school.jpg" alt="" draggable="false" />
         <button id="btn-play" class="hotspot" style="left:16%; top:63%; width:68%; height:8%;" aria-label="Play"></button>
         <button id="btn-howto" class="hotspot" style="left:23%; top:76.2%; width:54%; height:6.8%;" aria-label="How to play"></button>
         <button id="btn-gear" class="hotspot gear" style="left:85%; top:2.2%; width:11%; height:5%;" aria-label="Settings"></button>

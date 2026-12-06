@@ -4,8 +4,15 @@ Gather materials, build your mini base, and defend it from the zombies —
 beat every level and its boss, alone or with a team.
 
 ## Phase 1 (this build)
-- Homepage = Dawud's picture (`public/assets/homepage.jpg`), full-screen,
-  with real PLAY, HOW TO PLAY and Settings buttons over the drawn ones.
+- Homepage = Dawud's THREE pictures, full-screen, ROTATING — campsite
+  (`public/assets/homepage-campsite.jpg`) → school
+  (`public/assets/homepage-school.jpg`) → street
+  (`public/assets/homepage.jpg`), changing every 15 seconds and fading
+  into the next one like the GTA loading screen. Two stacked layers
+  crossfade (~1.5s); the real PLAY, HOW TO PLAY and Settings buttons stay
+  in the same spots above the fading pictures. One global wall-clock timer
+  runs from page load, so the rotation keeps going behind Settings /
+  HOW TO PLAY and while the blank screen is showing.
 - PLAY → a blank screen (no gameplay yet — that comes in later phases),
   with a "‹ Menu" button back.
 - Settings (gear): working volume slider, Sound on/off, Music on/off, and
